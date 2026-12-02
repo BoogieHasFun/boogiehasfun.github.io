@@ -9,5 +9,5 @@
 ### Finding your local ip
   Windows: Run `ipconfig` in CMD or Powershell, look for an adapter named something like `Wireless LAN adapter Wi-Fi:` or `Ethernet adapter Ethernet:` with `IPv4 Address.....` under it
   <br>Linux: Run `ip address`, can be shortened to `ip a`  
-  <br>MacOS: run `ifconfig`  
+  MacOS: run `ifconfig`  
   if that don't work search it up
